@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#e5e5e5",
+  "strongColor": "#ffffff",
+  "weakColor": "#9ca3af",
+  "radarColor": "#c0c0c0",
+  "growingAnimation": true,
+  "contribColors": ["#1f2226", "#4b5563", "#9ca3af", "#c0c0c0", "#f3f4f6"],
+  "fileName": "profile-silver.svg"
+}
