@@ -7,3 +7,4 @@
 <p align="center"><img src="./stack.svg" alt="Python, JavaScript, SQL, NumPy, Three.js, TensorFlow.js, Leaflet, WebSockets, Git" width="100%"></p>
 
 <p align="center"><img src="./profile-3d-contrib/profile-silver.svg" alt="3D contribution graph" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/samjonas2011/samjonas2011/output/snake.svg" alt="Contribution snake" width="100%"></p>
